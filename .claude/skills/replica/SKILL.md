@@ -63,6 +63,14 @@ folder before running that stage, and follow it; this file only sequences.
   done, sweep clean, listing linted. If the gate fails, fix and rerun the
   failing stage rather than shipping around it.
 
+## Several apps in one repo
+
+When the repo already hosts other apps (a GitHub Pages site with one folder
+per app), keep each clone's planning files in `replica/<app>/` instead of
+`replica/`, and build the app in its own folder (`<app>/`). Every stage then
+reads and writes under `replica/<app>/`. Example: `replica/calories/` and
+`luqma/`.
+
 ## Resuming
 
 If `replica/` already has files, do not start over: find the last stage
