@@ -1,26 +1,26 @@
 feature,area,priority,original,clone,notes
-Onboarding with goal and daily calorie budget,onboarding,must,yes,no,
-Log a meal by typing it in Arabic words,logging,must,yes,no,on-device parser instead of LLM
-Dialect spellings and quantity words understood,logging,must,yes,no,
-Calories protein carbs fat per item and per day,logging,must,yes,no,
-Correct an item: portion grams or exact calories,logging,must,yes,no,fixes the label-accuracy complaint
-Delete or move an item between meals,logging,must,yes,no,
-Daily budget ring with remaining calories,today,must,yes,no,
-Meals grouped breakfast lunch dinner snack,today,must,yes,no,
-Water tracking,tracking,must,yes,no,
-History of past days,history,must,yes,no,
-Fully Arabic RTL interface with English switch,platform,must,yes,no,
-Saved frequent meals logged in one tap,logging,should,yes,no,
-Log a whole day in one message split into meals,logging,should,yes,no,
-Manual workouts with calories burned,tracking,should,yes,no,
-Burned calories added back to budget (optional),tracking,should,yes,no,
-Private weight check-ins with trend,tracking,should,yes,no,
-Works offline,platform,should,yes,no,PWA service worker
-Delete all data,settings,should,yes,no,
-Arab regional foods in the database,logging,should,yes,no,kabsa mansaf koshari etc
-Voice input for meals,logging,could,yes,no,Web Speech API where available
-Steps widget,platform,could,yes,no,
-Mixed Arabic and English in one message,logging,could,yes,no,
+Onboarding with goal and daily calorie budget,onboarding,must,yes,yes,
+Log a meal by typing it in Arabic words,logging,must,yes,yes,on-device parser instead of LLM
+Dialect spellings and quantity words understood,logging,must,yes,yes,
+Calories protein carbs fat per item and per day,logging,must,yes,yes,
+Correct an item: portion grams or exact calories,logging,must,yes,yes,fixes the label-accuracy complaint
+Delete or move an item between meals,logging,must,yes,yes,
+Daily budget ring with remaining calories,today,must,yes,yes,
+Meals grouped breakfast lunch dinner snack,today,must,yes,yes,
+Water tracking,tracking,must,yes,yes,
+History of past days,history,must,yes,yes,
+Fully Arabic RTL interface with English switch,platform,must,yes,yes,
+Saved frequent meals logged in one tap,logging,should,yes,yes,
+Log a whole day in one message split into meals,logging,should,yes,yes,
+Manual workouts with calories burned,tracking,should,yes,yes,
+Burned calories added back to budget (optional),tracking,should,yes,yes,
+Private weight check-ins with trend,tracking,should,yes,yes,
+Works offline,platform,should,yes,yes,PWA service worker
+Delete all data,settings,should,yes,yes,
+Arab regional foods in the database,logging,should,yes,yes,kabsa mansaf koshari etc
+Voice input for meals,logging,could,yes,yes,Web Speech API where available
+Steps widget,platform,could,yes,no,no pedometer API on the web; count steps as a workout instead
+Mixed Arabic and English in one message,logging,could,yes,partial,English food names in the database resolve; English quantity words do not
 AI chat with daily credits,logging,could,yes,skip,needs a server-side key; replaced by the on-device parser
 Photo calorie estimation (Plus),logging,could,yes,skip,needs an AI service
 Apple Health import of active calories,tracking,should,yes,skip,iOS only
