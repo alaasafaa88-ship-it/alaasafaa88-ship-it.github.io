@@ -96,10 +96,13 @@ window.Parser = (function () {
     if (cur.length) segs.push(cur);
     return segs;
   }
+  // quantity words, units and sizes are never looked up as foods (حبتين must not stem to حب)
+  function reserved(w) { return NUM[w] != null || !!UNITS[w] || SIZE[w] != null || /^\d/.test(w) || (w.endsWith('تين') && !!UNITS[w.slice(0, -3) + 'ه']) || (w.endsWith('ين') && !!UNITS[w.slice(0, -2)]); }
   function parseSegment(words) {
     const spans = []; let i = 0;
     while (i < words.length) {
       let hit = null;
+      if (reserved(words[i])) { i++; continue; }
       for (let n = Math.min(maxN, words.length - i); n >= 1; n--) { const r = lookup(words.slice(i, i + n)); if (r) { hit = { ...r, start: i, end: i + n }; break; } }
       if (hit) { spans.push(hit); i = hit.end; } else i++;
     }
