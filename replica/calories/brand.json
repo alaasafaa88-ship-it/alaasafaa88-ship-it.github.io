@@ -1,0 +1,6 @@
+{
+  "_about": "Used by sweep.py, listing.py and replica-deploy. Everything here belongs to the original and must not appear in luqma/.",
+  "avoid": ["خطوة", "Khtwa", "Khtwa: AI Calorie Counter", "app.khtwa", "Abdulrahman Maaz"],
+  "domains": ["khtwa.app"],
+  "colors": []
+}
