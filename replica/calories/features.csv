@@ -1,0 +1,33 @@
+feature,area,priority,original,clone,notes
+Onboarding with goal and daily calorie budget,onboarding,must,yes,yes,
+Log a meal by typing it in Arabic words,logging,must,yes,yes,on-device parser instead of LLM
+Dialect spellings and quantity words understood,logging,must,yes,yes,
+Calories protein carbs fat per item and per day,logging,must,yes,yes,
+Correct an item: portion grams or exact calories,logging,must,yes,yes,fixes the label-accuracy complaint
+Delete or move an item between meals,logging,must,yes,yes,
+Daily budget ring with remaining calories,today,must,yes,yes,
+Meals grouped breakfast lunch dinner snack,today,must,yes,yes,
+Water tracking,tracking,must,yes,yes,
+History of past days,history,must,yes,yes,
+Fully Arabic RTL interface with English switch,platform,must,yes,yes,
+Saved frequent meals logged in one tap,logging,should,yes,yes,
+Log a whole day in one message split into meals,logging,should,yes,yes,
+Manual workouts with calories burned,tracking,should,yes,yes,
+Burned calories added back to budget (optional),tracking,should,yes,yes,
+Private weight check-ins with trend,tracking,should,yes,yes,
+Works offline,platform,should,yes,yes,PWA service worker
+Delete all data,settings,should,yes,yes,
+Arab regional foods in the database,logging,should,yes,yes,kabsa mansaf koshari etc
+Voice input for meals,logging,could,yes,yes,Web Speech API where available
+Steps widget,platform,could,yes,no,no pedometer API on the web; count steps as a workout instead
+Mixed Arabic and English in one message,logging,could,yes,partial,English food names in the database resolve; English quantity words do not
+AI chat with daily credits,logging,could,yes,skip,needs a server-side key; replaced by the on-device parser
+Photo calorie estimation (Plus),logging,could,yes,skip,needs an AI service
+Apple Health import of active calories,tracking,should,yes,skip,iOS only
+Sign in with Apple and account deletion,account,should,yes,skip,no accounts; data stays on device
+Plus subscription and 7-day trial,billing,could,yes,skip,the clone is free
+"Exact calories and grams typed over the estimate, by sheet or by words",logging,must,no,yes,fix 1: the 1-star label complaint
+Unlimited on-device logging with no AI credit and no internet,logging,must,no,yes,fix 3: the original spends daily AI credits
+Installable on Android and desktop as a PWA,platform,should,no,yes,fix 4: the original is iOS only
+No ads no account no subscription stated on the welcome screen,onboarding,should,no,yes,fix 5
+Steps logged as a walking workout with a kcal estimate,tracking,could,no,yes,fix 7: no pedometer on the web
