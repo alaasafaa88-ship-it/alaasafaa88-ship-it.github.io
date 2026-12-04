@@ -1,0 +1,154 @@
+{
+ "_about": "Themes reviews.py sorts feedback into. Patterns are Python regular expressions, matched case-insensitively against the review text. kind is complaint (something users hate) or request (something users want that is missing). Edit freely: add the app category's own words (for a booking app: double booking, time zone, no-show).",
+ "request_patterns": [
+  "\\bi wish\\b",
+  "\\bplease add\\b",
+  "\\bwould be (nice|great|good|helpful)\\b",
+  "\\bwould love\\b",
+  "\\bneeds? (a|an|the|to|more)\\b",
+  "\\bno way to\\b",
+  "\\bthere'?s no (way|option)\\b",
+  "\\b(can'?t|cannot|unable to) (even )?(add|change|edit|set|choose|export|import|customi[sz]e|connect|undo|delete|turn off)\\b",
+  "\\b(missing|lacks|lacking)\\b",
+  "\\bdoesn'?t (have|support|let|allow)\\b",
+  "\\bif only\\b",
+  "\\bfeature request\\b",
+  "\\bwhy (can'?t|isn'?t|doesn'?t)\\b",
+  "ياريت",
+  "يا ريت",
+  "اتمنى|أتمنى",
+  "لو (تضيفون|تضيف|يضيفون|ينضاف)",
+  "ينقص(ه|ها)?",
+  "ما (فيه|في|يوجد|اقدر|أقدر)",
+  "محتاج(ين)?",
+  "نتمنى"
+ ],
+ "themes": [
+  {
+   "id": "accuracy",
+   "label": "Calorie estimates are wrong",
+   "kind": "complaint",
+   "patterns": [
+    "غير دقيق",
+    "مو دقيق",
+    "مش دقيق",
+    "يتوقع من كيفه",
+    "خط[اأ]",
+    "inaccurate",
+    "wrong (calories|number)",
+    "not accurate",
+    "off by"
+   ]
+  },
+  {
+   "id": "pricing",
+   "label": "Price, subscriptions and credits",
+   "kind": "complaint",
+   "patterns": [
+    "اشتراك",
+    "باشتراكات",
+    "مدفوع",
+    "فلوس",
+    "غالي",
+    "credits?",
+    "subscription",
+    "paywall",
+    "expensive",
+    "premium",
+    "trial"
+   ]
+  },
+  {
+   "id": "ai_limits",
+   "label": "AI limits and needing internet",
+   "kind": "complaint",
+   "patterns": [
+    "ذكاء اصطناعي",
+    "ai\\b",
+    "انترنت|إنترنت",
+    "نت ",
+    "offline",
+    "credit"
+   ]
+  },
+  {
+   "id": "arab_food",
+   "label": "Arab food knowledge",
+   "kind": "complaint",
+   "patterns": [
+    "اكلاتنا|أكلاتنا",
+    "الأكل العربي|الاكل العربي",
+    "كبسة|كبسه|مندي|منسف|كشري|مجبوس",
+    "arabic food",
+    "our food"
+   ]
+  },
+  {
+   "id": "bugs",
+   "label": "Bugs and crashes",
+   "kind": "complaint",
+   "patterns": [
+    "يعلق",
+    "يطلع برا|يطلع بره",
+    "ما يفتح",
+    "مشكلة|مشكله",
+    "crash",
+    "bug",
+    "not working",
+    "error",
+    "يهنق"
+   ]
+  },
+  {
+   "id": "ads",
+   "label": "Ads",
+   "kind": "complaint",
+   "patterns": [
+    "اعلانات|إعلانات",
+    "\\bads\\b"
+   ]
+  },
+  {
+   "id": "platforms",
+   "label": "Android, web and offline",
+   "kind": "request",
+   "patterns": [
+    "اندرويد|أندرويد|android",
+    "ويب|web",
+    "هواوي|huawei",
+    "offline",
+    "بدون نت"
+   ]
+  },
+  {
+   "id": "tracking",
+   "label": "Steps, water, activity and health sync",
+   "kind": "request",
+   "patterns": [
+    "خطوات|steps",
+    "الماء|water",
+    "نشاط|رياض|workout|activity",
+    "apple health|صحة"
+   ]
+  },
+  {
+   "id": "photo",
+   "label": "Photo logging",
+   "kind": "request",
+   "patterns": [
+    "تصوير|صور|photo|camera|picture"
+   ]
+  },
+  {
+   "id": "customisation",
+   "label": "Customisation and control",
+   "kind": "request",
+   "patterns": [
+    "dark mode",
+    "الوضع الليلي|الوضع الداكن",
+    "تعديل|edit",
+    "خيار|option"
+   ]
+  }
+ ]
+}

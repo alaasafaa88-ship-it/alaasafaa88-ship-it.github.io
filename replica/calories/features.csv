@@ -26,3 +26,8 @@ Photo calorie estimation (Plus),logging,could,yes,skip,needs an AI service
 Apple Health import of active calories,tracking,should,yes,skip,iOS only
 Sign in with Apple and account deletion,account,should,yes,skip,no accounts; data stays on device
 Plus subscription and 7-day trial,billing,could,yes,skip,the clone is free
+"Exact calories and grams typed over the estimate, by sheet or by words",logging,must,no,yes,fix 1: the 1-star label complaint
+Unlimited on-device logging with no AI credit and no internet,logging,must,no,yes,fix 3: the original spends daily AI credits
+Installable on Android and desktop as a PWA,platform,should,no,yes,fix 4: the original is iOS only
+No ads no account no subscription stated on the welcome screen,onboarding,should,no,yes,fix 5
+Steps logged as a walking workout with a kcal estimate,tracking,could,no,yes,fix 7: no pedometer on the web
