@@ -1,0 +1,28 @@
+feature,area,priority,original,clone,notes
+Onboarding with goal and daily calorie budget,onboarding,must,yes,no,
+Log a meal by typing it in Arabic words,logging,must,yes,no,on-device parser instead of LLM
+Dialect spellings and quantity words understood,logging,must,yes,no,
+Calories protein carbs fat per item and per day,logging,must,yes,no,
+Correct an item: portion grams or exact calories,logging,must,yes,no,fixes the label-accuracy complaint
+Delete or move an item between meals,logging,must,yes,no,
+Daily budget ring with remaining calories,today,must,yes,no,
+Meals grouped breakfast lunch dinner snack,today,must,yes,no,
+Water tracking,tracking,must,yes,no,
+History of past days,history,must,yes,no,
+Fully Arabic RTL interface with English switch,platform,must,yes,no,
+Saved frequent meals logged in one tap,logging,should,yes,no,
+Log a whole day in one message split into meals,logging,should,yes,no,
+Manual workouts with calories burned,tracking,should,yes,no,
+Burned calories added back to budget (optional),tracking,should,yes,no,
+Private weight check-ins with trend,tracking,should,yes,no,
+Works offline,platform,should,yes,no,PWA service worker
+Delete all data,settings,should,yes,no,
+Arab regional foods in the database,logging,should,yes,no,kabsa mansaf koshari etc
+Voice input for meals,logging,could,yes,no,Web Speech API where available
+Steps widget,platform,could,yes,no,
+Mixed Arabic and English in one message,logging,could,yes,no,
+AI chat with daily credits,logging,could,yes,skip,needs a server-side key; replaced by the on-device parser
+Photo calorie estimation (Plus),logging,could,yes,skip,needs an AI service
+Apple Health import of active calories,tracking,should,yes,skip,iOS only
+Sign in with Apple and account deletion,account,should,yes,skip,no accounts; data stays on device
+Plus subscription and 7-day trial,billing,could,yes,skip,the clone is free
