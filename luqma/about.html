@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لقمة - اكتب ما أكلت بلهجتك واعرف السعرات</title>
+<meta name="description" content="حاسبة سعرات عربية تفهم كلامك: نص صحن كبسة، بيضتين وخبز. مجانية، بدون حساب، تعمل بدون إنترنت.">
+<meta property="og:title" content="لقمة - حاسبة السعرات العربية">
+<meta property="og:description" content="اكتب ما أكلت بلهجتك واعرف السعرات فوراً. مجاني، بدون حساب، يعمل بدون إنترنت.">
+<meta property="og:image" content="icons/icon-512.png">
+<link rel="icon" href="icons/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--border:#e3e6ea;--text:#14171c;--muted:#5b6470;--accent:#0f766e;--on:#fff;--r:22px}
+*{box-sizing:border-box}body{margin:0;font-family:Tajawal,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.logo{font-weight:800;font-size:22px;color:var(--accent);text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:var(--on);font-weight:700;padding:12px 24px;border-radius:999px;text-decoration:none;font-size:18px}
+.btn--ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.hero{text-align:center;padding:48px 0 32px}
+.hero h1{font-size:clamp(28px,6vw,44px);line-height:1.2;margin:0 0 12px;font-weight:800}
+.hero p{font-size:20px;color:var(--muted);margin:0 0 24px}
+.demo{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:20px;margin:32px auto 0;max-width:420px;text-align:start}
+.bubble{background:#e6f1f0;border-radius:16px;padding:10px 14px;margin:0 0 10px;display:inline-block}
+.row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)}.row:last-child{border:0;font-weight:800}
+.hint{color:var(--muted);font-size:14px}
+section{padding:32px 0}h2{font-size:26px;margin:0 0 16px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:20px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--muted)}
+.steps{counter-reset:s}.steps .card{position:relative;padding-top:44px}.steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:14px;inset-inline-start:20px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:28px;font-weight:800}
+table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--r);overflow:hidden}th,td{padding:12px 14px;border-bottom:1px solid var(--border);text-align:start}th{background:#e6f1f0}
+details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 16px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}
+footer{padding:32px 0;color:var(--muted);font-size:14px;text-align:center}footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="./">🥗 لقمة</a><a class="btn btn--ghost" href="./">افتح التطبيق</a></header>
+
+<section class="hero">
+  <h1>اكتب ما أكلت بلهجتك، واعرف السعرات فوراً</h1>
+  <p>حاسبة سعرات عربية تعرف الكبسة والمنسف والكشري. مجانية، بدون حساب، وتعمل بدون إنترنت على أندرويد وآيفون والكمبيوتر.</p>
+  <a class="btn" href="./">ابدأ الآن، مجاناً</a>
+  <div class="demo" aria-label="مثال">
+    <div class="bubble">بيضتين وخبز ونص صحن كبسة</div>
+    <div class="row"><span>بيض · 2 حبة</span><span>155 سعرة</span></div>
+    <div class="row"><span>خبز · 1 رغيف</span><span>248 سعرة</span></div>
+    <div class="row"><span>كبسة · ½ صحن</span><span>289 سعرة</span></div>
+    <div class="row"><span>المجموع</span><span>692 سعرة</span></div>
+    <p class="hint">تقدر تعدّل بكلمة: «خلها 300 سعرة» أو «كانت 125 غرام»</p>
+  </div>
+</section>
+
+<section>
+  <h2>المشكلة</h2>
+  <div class="grid">
+    <div class="card"><h3>تطبيقات السعرات ما تعرف أكلنا</h3><p>تبحث عن «كبسة» فتلاقي أرز أبيض. وتحتاج اشتراك شهري حتى تسجّل غداءك.</p></div>
+    <div class="card"><h3>الذكاء الاصطناعي يخمّن</h3><p>الملصق يقول 83 سعرة والتطبيق يقول 93. وبعد كم رسالة ينتهي رصيد اليوم أو ينقطع النت.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>كيف تشتغل</h2>
+  <div class="grid steps">
+    <div class="card"><h3>اكتب أو تكلّم</h3><p>«نص صحن كبسة وكوب لبن». بالفصحى أو باللهجة، بالأرقام أو بالكلمات.</p></div>
+    <div class="card"><h3>راجع وعدّل</h3><p>كل صنف بكميته وغراماته وسعراته. غيّر الرقم من العلبة إذا كان أدق.</p></div>
+    <div class="card"><h3>سجّل بضغطة</h3><p>تتوزع على الفطور والغداء والعشاء، ويتحدث المتبقي من هدفك فوراً.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>ليش لقمة</h2>
+  <div class="grid">
+    <div class="card"><h3>الرقم من العلبة هو الصح</h3><p>عدّل أي صنف بالغرام أو بالسعرات بالضبط، أو بكلمة واحدة.</p></div>
+    <div class="card"><h3>بدون حدود يومية</h3><p>الفهم يصير على جهازك. سجّل ما تشاء، بدون إنترنت.</p></div>
+    <div class="card"><h3>أكثر من 200 طعام عربي</h3><p>كبسة، مندي، منسف، كشري، مجبوس، فول، فلافل، شاورما، معمول…</p></div>
+    <div class="card"><h3>يوم كامل في رسالة</h3><p>«الفطور بيض، الغداء كبسة، العشاء لبن» وتتوزع على الوجبات.</p></div>
+    <div class="card"><h3>الماء والنشاط والوزن</h3><p>أكواب الماء، التمارين مع تقدير الحرق، والوزن مع رسم بياني خاص بك.</p></div>
+    <div class="card"><h3>بياناتك عندك</h3><p>لا حساب، لا إعلانات، لا تتبع. نسخة احتياطية بملف واحد متى شئت.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>السعر</h2>
+  <table>
+    <tr><th>الخطة</th><th>السعر</th><th>تشمل</th></tr>
+    <tr><td>لقمة</td><td>مجاني، للأبد</td><td>كل شيء. بدون إعلانات، بدون اشتراك، بدون رصيد يومي.</td></tr>
+  </table>
+  <p class="hint">مفتوح المصدر. إذا أفادك، شاركه مع صديق.</p>
+</section>
+
+<section>
+  <h2>أسئلة</h2>
+  <details><summary>هل القيم دقيقة؟</summary><p>تقديرية من جداول غذائية عامة، مثل أي تطبيق. الفرق أن لقمة تخليك تكتب الرقم الصحيح من الملصق بسهولة، ويبقى محفوظاً.</p></details>
+  <details><summary>هل يحتاج إنترنت؟</summary><p>أول مرة فقط لتحميل التطبيق. بعدها يعمل بدون نت، وتقدر تضيفه للشاشة الرئيسية كتطبيق.</p></details>
+  <details><summary>وين تنحفظ بياناتي؟</summary><p>على جهازك فقط، في متصفحك. ما تُرسل لأي خادم. خذ نسخة احتياطية من الإعدادات، خصوصاً قبل مسح بيانات المتصفح.</p></details>
+  <details><summary>هل يصوّر الطعام؟</summary><p>لا. لقمة يفهم الكلام فقط، لأن التصوير يحتاج خدمة ذكاء اصطناعي مدفوعة واتصالاً دائماً.</p></details>
+  <details><summary>هل يعمل على آيفون؟</summary><p>نعم، من سفاري. ومن كروم على أندرويد والكمبيوتر.</p></details>
+</section>
+
+<section class="hero"><h2>جرّبه بأول وجبة</h2><a class="btn" href="./">افتح لقمة</a></section>
+<footer><a href="privacy.html">الخصوصية</a> · مفتوح المصدر · القيم الغذائية تقديرية من جداول عامة</footer>
+</div>
+</body>
+</html>

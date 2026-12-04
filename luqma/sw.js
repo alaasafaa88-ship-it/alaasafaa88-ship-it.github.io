@@ -1,5 +1,5 @@
-const CACHE = 'luqma-v1';
-const ASSETS = ['./', './index.html', './css/app.css', './js/app.js', './js/parser.js', './js/foods.js', './manifest.webmanifest', './icons/icon.svg'];
+const CACHE = 'luqma-v2';
+const ASSETS = ['./', './index.html', './css/app.css', './js/app.js', './js/parser.js', './js/foods.js', './manifest.webmanifest', './icons/icon.svg', './about.html', './privacy.html'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
